@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Personagens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Selecione seu Lutador</h1>
+
+        <div id="character-details" class="details-panel hide">
+            <button id="close-btn" onclick="fecharDetalhes()">X</button>
+            <div class="details-content">
+                <img id="details-img" src="" alt="Personagem">
+                <div class="text-info">
+                    <h2 id="details-name"></h2>
+                    <p id="details-desc"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="char-card" onclick="mostrarDetalhes('Kael', 'Um mago poderoso especializado em magia de fogo.', 'https://via.placeholder.com/150/ff4d4d/ffffff?text=KAEL')">
+                <img src="https://via.placeholder.com/150/ff4d4d/ffffff?text=KAEL" alt="Kael">
+                <h3>Kael</h3>
+            </div>
+            <div class="char-card" onclick="mostrarDetalhes('Eira', 'Uma guerreira ágil que domina a espada curta.', 'https://via.placeholder.com/150/33d9b2/ffffff?text=EIRA')">
+                <img src="https://via.placeholder.com/150/33d9b2/ffffff?text=EIRA" alt="Eira">
+                <h3>Eira</h3>
+            </div>
+            <div class="char-card" onclick="mostrarDetalhes('Borin', 'Um anão robusto que usa um martelo de guerra.', 'https://via.placeholder.com/150/f7b731/ffffff?text=BORIN')">
+                <img src="https://via.placeholder.com/150/f7b731/ffffff?text=BORIN" alt="Borin">
+                <h3>Borin</h3>
+            </div>
+            <div class="char-card" onclick="mostrarDetalhes('Nyx', 'Uma assassina furtiva que ataca das sombras.', 'https://via.placeholder.com/150/8854d0/ffffff?text=NYX')">
+                <img src="https://via.placeholder.com/150/8854d0/ffffff?text=NYX" alt="Nyx">
+                <h3>Nyx</h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
